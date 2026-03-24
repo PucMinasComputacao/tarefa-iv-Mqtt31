@@ -103,11 +103,10 @@ main {
   align-items: center;
   justify-content: center;
   width: 100%;
+  display: block;
+  object-fit: cover;
 }
- 
-.img-placeholder.small  { height: 56px; }
-.img-placeholder.large  { height: 200px; }
-.img-placeholder.medium { height: 120px; border-radius: 4px; }
+  
  
 .img-icon {
   font-size: 28px;
